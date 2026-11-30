@@ -1,80 +1,84 @@
 {
- "semana": "3 al 8 de noviembre de 2026",
+ "semana": "1 al 6 de diciembre de 2026",
  "whatsapp": "59891507257",
  "promo": "Jueves de empanadas: 3 por $250",
  "publicaciones": [
   {
-   "id": "2026-11-03-a",
-   "fecha": "2026-11-03",
+   "id": "2026-12-01-a",
+   "fecha": "2026-12-01",
    "hora": "09:45",
    "donde": "Estado de WhatsApp",
-   "titulo": "Arepa rellena para el mediodía",
-   "foto": "La pieza ya está hecha con la foto de la arepa de carne mechada (la ves abajo). Toca Compartir y elige WhatsApp › Mi estado.",
-   "texto": "¡Epa, Mercedes! 🫓 Arepa rellena de carne mechada, pollo, cerdo o jamón, siempre con queso, a $170.\n\nPide por WhatsApp: «1 del 1» y el relleno, y listo. Te la llevamos o la buscas.\n📲 091 507 257 · Hoy de 10 a 13 y de 20 a 23.",
-   "imagen": "piezas/2026-11-03-a.jpg"
+   "titulo": "¡Volvimos! Arepa rellena",
+   "foto": "La pieza ya está hecha (la ves abajo). Toca «Guardar en el celular» o Compartir › WhatsApp › Mi estado.",
+   "imagen": "piezas/2026-12-01-a.jpg",
+   "texto": "¡Volvimos, Mercedes! 🇻🇪 Ya estamos de nuevo en la plancha. Arepa rellena de carne mechada, pollo, cerdo o jamón, siempre con queso, a $170.\n\nPide «1 del 1» y el relleno al 091 507 257. Hoy de 10 a 13 y de 20 a 23."
   },
   {
-   "id": "2026-11-03-b",
-   "fecha": "2026-11-03",
+   "id": "2026-12-01-b",
+   "fecha": "2026-12-01",
    "hora": "19:30",
    "donde": "Instagram",
-   "titulo": "Salchipapas, la más llamativa",
-   "foto": "La pieza ya está hecha con la foto de la salchipapa (la ves abajo). Toca Compartir y elige Instagram › Feed.",
-   "texto": "Esta noche hay salchipapas como en Venezuela 🔥 Papas, salchicha, chorizo, panceta y jamón, con choclo, cheddar, salsas y huevo arriba. Una caja que alcanza para compartir.\n\nPídela por WhatsApp al 091 507 257 diciendo «1 del 6». Abrimos de 20 a 23 y te la llevamos.\n\n📍 Salchipapas en Mercedes, Soriano. Delivery y para llevar.\n\n#Salchipapas #Salchipapa #Mercedes #ComidaVenezolana #Arepalandia",
-   "imagen": "piezas/2026-11-03-b.jpg",
+   "titulo": "¡Volvimos! Arepas hechas en el momento",
+   "foto": "La pieza ya está hecha (la ves abajo). Guárdala y súbela en Instagram › Publicación. Copia el texto de abajo.",
+   "imagen": "piezas/2026-12-01-b.jpg",
+   "alt_foto": "Arepa de jamón y queso sobre queso rallado.",
+   "texto": "¡Volvimos! 🫓 Después de unos días de descanso, Arepalandia vuelve a encender la plancha. Arepas hechas una por una, en el momento, con rellenos caseros.\n\n¿Cuál fue la que más extrañaste? Cuéntanos en los comentarios 👇 y pídela al 091 507 257. Esta noche de 20 a 23.\n\n📍 Arepas venezolanas en Mercedes, Soriano. Delivery y para llevar.\n\n#Arepas #ArepasVenezolanas #Mercedes #ComidaVenezolana #Arepalandia",
+   "hashtags": [
+    "#Arepas",
+    "#ArepasVenezolanas",
+    "#Mercedes",
+    "#ComidaVenezolana",
+    "#Arepalandia"
+   ],
+   "alt": "Arepa venezolana de Arepalandia, comida venezolana en Mercedes, Uruguay. Arepa de jamón y queso sobre queso rallado."
+  },
+  {
+   "id": "2026-12-02-r",
+   "fecha": "2026-12-02",
+   "hora": "19:30",
+   "donde": "Instagram (Reel)",
+   "titulo": "Reel: salchipapas como en Venezuela",
+   "foto": "El reel ya está editado (lo ves abajo) y trae música propia. Si quieres, en Instagram cámbiala por una canción en tendencia desde la biblioteca: así lo muestra a más gente.",
+   "imagen": "piezas/reel-salchipapas.mp4",
+   "texto": "Salchipapas como en Venezuela 🔥 Papas, carne, salchicha, salsas, jamón, queso fundido y huevo arriba. Etiqueta a quien te la vas a comer 👀\n\nPídela «1 del 6» al 091 507 257 o pasa por Rodó 920, Mercado de Mercedes. Abrimos de 20 a 23.\n\n📍 Salchipapas en Mercedes, Soriano. Delivery y para llevar.\n\n#Salchipapas #Salchipapa #Mercedes #ComidaVenezolana #Arepalandia",
    "hashtags": [
     "#Salchipapas",
     "#Salchipapa",
     "#Mercedes",
     "#ComidaVenezolana",
     "#Arepalandia"
-   ],
-   "alt": "Salchipapas de Arepalandia, comida venezolana en Mercedes, Uruguay."
-  },
-  {
-   "id": "2026-11-04-a",
-   "fecha": "2026-11-04",
-   "hora": "19:30",
-   "donde": "Estado de WhatsApp",
-   "titulo": "Combo pana",
-   "foto": "Foto de dos arepas rellenas y un Limol juntos sobre el mostrador.",
-   "texto": "Combo pana 🫓🫓🥤 2 arepas rellenas + Limol a $350 (suelto sale $390).\n\nPide «combo pana» por WhatsApp al 091 507 257. Hoy de 20 a 23, te lo llevamos a toda Mercedes."
-  },
-  {
-   "id": "2026-11-04-r",
-   "fecha": "2026-11-04",
-   "hora": "19:30",
-   "donde": "Instagram (Reel)",
-   "titulo": "Reel: arepas y tequeños, de la plancha a tu casa",
-   "foto": "El reel ya está editado (lo ves abajo). Al subirlo en Instagram elige Reel y agrégale una canción en tendencia desde la biblioteca de Instagram: así lo muestra a más gente.",
-   "imagen": "piezas/reel-muestra.mp4",
-   "texto": "Así nacen tus arepas 🫓 Hechas en el momento, con rellenos caseros, tequeños recién fritos y directo a tu casa.\n\n¿Cuál pides hoy? Escríbenos al 091 507 257 o pasa por Rodó 920, Mercado de Mercedes. Abrimos de 20 a 23.\n\n📍 Tequeños en Mercedes, Soriano. Delivery y para llevar.\n\n#Tequeños #Arepas #Mercedes #ComidaVenezolana #Arepalandia",
-   "alt_foto": "Video de arepas en la plancha, relleno casero, una arepa con palta y tequeños recién fritos.",
-   "hashtags": [
-    "#Tequeños",
-    "#Arepas",
-    "#Mercedes",
-    "#ComidaVenezolana",
-    "#Arepalandia"
    ]
   },
   {
-   "id": "2026-11-05-a",
-   "fecha": "2026-11-05",
+   "id": "2026-12-02-a",
+   "fecha": "2026-12-02",
+   "hora": "19:45",
+   "donde": "Estado de WhatsApp",
+   "titulo": "Salchipapas esta noche",
+   "foto": "La pieza ya está hecha (la ves abajo). Toca «Guardar en el celular» o Compartir › WhatsApp › Mi estado.",
+   "imagen": "piezas/2026-12-02-a.jpg",
+   "texto": "Esta noche: salchipapas 🔥 Una caja para compartir a $450.\n\nPide «1 del 6» al 091 507 257. Hoy de 20 a 23, te la llevamos."
+  },
+  {
+   "id": "2026-12-03-a",
+   "fecha": "2026-12-03",
    "hora": "09:45",
    "donde": "Estado de WhatsApp y lista de difusión",
    "titulo": "Jueves de empanadas",
-   "foto": "Foto de 3 empanadas venezolanas doraditas, una abierta para que se vea el relleno.",
+   "foto": "La pieza ya está hecha (la ves abajo). Toca «Guardar en el celular» o Compartir › WhatsApp › Mi estado.",
+   "imagen": "piezas/2026-12-03-a.jpg",
    "texto": "¡Hoy es jueves de empanadas! 🥟 3 empanadas venezolanas por $250. Pollo, carne, cerdo o jamón con queso.\n\nVale todo el día, mediodía y noche. Escribe «JUEVES» al 091 507 257 y te las llevamos."
   },
   {
-   "id": "2026-11-05-b",
-   "fecha": "2026-11-05",
+   "id": "2026-12-03-b",
+   "fecha": "2026-12-03",
    "hora": "19:15",
    "donde": "Instagram",
-   "titulo": "Video de empanadas",
-   "foto": "Video de 10 segundos: sacando las empanadas del aceite y abriendo una. De cerca.",
-   "texto": "Jueves de empanadas en Arepalandia 🥟 Doraditas, crocantes y bien rellenas de pollo, carne, cerdo o jamón con queso. Hoy tenemos promo: pregúntanos por WhatsApp.\n\nEscríbenos «JUEVES» al 091 507 257 y te las llevamos calentitas a toda Mercedes.\n\n📍 Empanadas venezolanas en Mercedes, Soriano. Delivery y para llevar.\n\n#Empanadas #EmpanadasVenezolanas #Mercedes #ComidaVenezolana #Arepalandia",
+   "titulo": "Empanadas venezolanas",
+   "foto": "La pieza ya está hecha (la ves abajo). Guárdala y súbela en Instagram › Publicación. Copia el texto de abajo.",
+   "imagen": "piezas/2026-12-03-b.jpg",
+   "alt_foto": "Dos empanadas doradas con salsas al costado.",
+   "texto": "Jueves de empanadas en Arepalandia 🥟 Masa de maíz doradita y crocante, bien rellena de pollo, carne, cerdo o jamón con queso. Hoy tenemos promo: pregúntanos por WhatsApp.\n\nEscríbenos «JUEVES» al 091 507 257. Esta noche de 20 a 23.\n\n📍 Empanadas venezolanas en Mercedes, Soriano. Delivery y para llevar.\n\n#Empanadas #EmpanadasVenezolanas #Mercedes #ComidaVenezolana #Arepalandia",
    "hashtags": [
     "#Empanadas",
     "#EmpanadasVenezolanas",
@@ -82,51 +86,76 @@
     "#ComidaVenezolana",
     "#Arepalandia"
    ],
-   "alt": "Empanadas venezolanas de Arepalandia, comida venezolana en Mercedes, Uruguay."
+   "alt": "Empanadas venezolanas de Arepalandia, comida venezolana en Mercedes, Uruguay. Dos empanadas doradas con salsas al costado."
   },
   {
-   "id": "2026-11-06-a",
-   "fecha": "2026-11-06",
+   "id": "2026-12-04-a",
+   "fecha": "2026-12-04",
    "hora": "19:00",
    "donde": "Instagram",
-   "titulo": "Reina Pepiada (video)",
-   "foto": "Video de 10 segundos abriendo una Reina Pepiada con la mano, de cerca, que se vea la crema de palta.",
-   "texto": "Viernes de Reina Pepiada 💚 Pollo desmenuzado con crema de palta, la arepa más querida de Venezuela.\n\nPide «1 del 2» por WhatsApp al 091 507 257. Abrimos de 20 a 23, ¡chévere para arrancar el finde!\n\n📍 Reina Pepiada en Mercedes, Soriano. Delivery y para llevar.\n\n#ReinaPepiada #Arepas #Mercedes #ComidaVenezolana #Arepalandia",
+   "titulo": "Arepa Perico",
+   "foto": "La pieza ya está hecha (la ves abajo). Guárdala y súbela en Instagram › Publicación. Copia el texto de abajo.",
+   "imagen": "piezas/2026-12-04-a.jpg",
+   "alt_foto": "Arepa Perico con huevo revuelto, tomate y perejil.",
+   "texto": "¿Conoces la Arepa Perico? 🍳 El clásico desayuno venezolano: huevo revuelto con tomate y cebolla dentro de una arepa recién hecha. En Venezuela se come a cualquier hora, y acá también.\n\nPide «1 del 3» al 091 507 257. Esta noche de 20 a 23.\n\n📍 Arepas venezolanas en Mercedes, Soriano. Delivery y para llevar.\n\n#Arepas #ArepasVenezolanas #Mercedes #ComidaVenezolana #Arepalandia",
    "hashtags": [
-    "#ReinaPepiada",
     "#Arepas",
+    "#ArepasVenezolanas",
     "#Mercedes",
     "#ComidaVenezolana",
     "#Arepalandia"
    ],
-   "alt": "Reina Pepiada de Arepalandia, comida venezolana en Mercedes, Uruguay."
+   "alt": "Arepa venezolana de Arepalandia, comida venezolana en Mercedes, Uruguay. Arepa Perico con huevo revuelto, tomate y perejil."
   },
   {
-   "id": "2026-11-06-b",
-   "fecha": "2026-11-06",
+   "id": "2026-12-04-b",
+   "fecha": "2026-12-04",
    "hora": "19:30",
    "donde": "Estado de WhatsApp",
-   "titulo": "Viernes de arepas",
-   "foto": "Usa el mismo video de la Reina Pepiada.",
-   "texto": "Viernes de arepas 🫓 Reina Pepiada $190, arepa rellena $170, tequeños $140.\n\nPide por número al 091 507 257: por ejemplo «2 del 1 y 1 del 7». Te lo llevamos."
+   "titulo": "Viernes de Perico",
+   "foto": "La pieza ya está hecha (la ves abajo). Toca «Guardar en el celular» o Compartir › WhatsApp › Mi estado.",
+   "imagen": "piezas/2026-12-04-b.jpg",
+   "texto": "Viernes de arepas 🫓 Arepa Perico $180, Reina Pepiada $190, arepa rellena $170.\n\nPide por número al 091 507 257: por ejemplo «2 del 3 y 1 del 2». Te lo llevamos."
   },
   {
-   "id": "2026-11-07-a",
-   "fecha": "2026-11-07",
-   "hora": "19:30",
-   "donde": "Estado de WhatsApp",
-   "titulo": "Detrás del mostrador",
-   "foto": "Video corto de tus manos armando una arepa en la plancha. No hace falta que se vea tu cara.",
-   "texto": "Así las hacemos, una por una y en el momento 🙌 Harina, plancha y relleno casero.\n\nSábado de 20 a 23. Pide al 091 507 257 y te llega calentita."
-  },
-  {
-   "id": "2026-11-08-a",
-   "fecha": "2026-11-08",
+   "id": "2026-12-05-a",
+   "fecha": "2026-12-05",
    "hora": "19:00",
    "donde": "Instagram",
-   "titulo": "Tequeños con queso llanero",
-   "foto": "Video de 5 segundos partiendo un tequeño a la mitad, que se estire el queso.",
-   "texto": "Domingo de tequeños 🧀 Masa crocante y adentro auténtico queso llanero que se estira. También de jamón, panceta o dulce de leche.\n\nPide «1 del 7» al 091 507 257. Hoy de 20 a 23.\n\n📍 Tequeños en Mercedes, Soriano. Delivery y para llevar.\n\n#Tequeños #TequeñosVenezolanos #Mercedes #ComidaVenezolana #Arepalandia",
+   "titulo": "Sábado de picada",
+   "foto": "La pieza ya está hecha (la ves abajo). Guárdala y súbela en Instagram › Publicación. Copia el texto de abajo.",
+   "imagen": "piezas/2026-12-05-a.jpg",
+   "alt_foto": "Papas fritas en canasta, salsa casera y arepitas.",
+   "texto": "Sábado de picada 🍟 Papas fritas, tequeños, empanadas y guasacaca casera para compartir con amigos o en familia.\n\nArma la tuya y pídela al 091 507 257. Hoy de 20 a 23, te la llevamos.\n\n📍 Comida venezolana en Mercedes, Soriano. Delivery y para llevar.\n\n#Tequeños #Picada #Mercedes #ComidaVenezolana #Arepalandia",
+   "hashtags": [
+    "#Tequeños",
+    "#Picada",
+    "#Mercedes",
+    "#ComidaVenezolana",
+    "#Arepalandia"
+   ],
+   "alt": "Picada de Arepalandia, comida venezolana en Mercedes, Uruguay. Papas fritas en canasta, salsa casera y arepitas."
+  },
+  {
+   "id": "2026-12-05-b",
+   "fecha": "2026-12-05",
+   "hora": "19:30",
+   "donde": "Estado de WhatsApp",
+   "titulo": "Sábado de tequeños",
+   "foto": "La pieza ya está hecha (la ves abajo). Toca «Guardar en el celular» o Compartir › WhatsApp › Mi estado.",
+   "imagen": "piezas/2026-12-05-b.jpg",
+   "texto": "Sábado de tequeños 🧀 5 tequeños de queso llanero a $140. Papas fritas $80 y guasacaca $120 para acompañar.\n\nPide «1 del 7» al 091 507 257. Hoy de 20 a 23."
+  },
+  {
+   "id": "2026-12-06-a",
+   "fecha": "2026-12-06",
+   "hora": "19:00",
+   "donde": "Instagram",
+   "titulo": "Domingo de tequeños",
+   "foto": "La pieza ya está hecha (la ves abajo). Guárdala y súbela en Instagram › Publicación. Copia el texto de abajo.",
+   "imagen": "piezas/2026-12-06-a.jpg",
+   "alt_foto": "Cinco tequeños dorados, uno con el queso a la vista.",
+   "texto": "Domingo de tequeños 🧀 Masa crocante y adentro auténtico queso llanero que se estira. También de jamón, panceta, salame, muzzarella o dulce de leche.\n\n¿Cuál es tu favorito? Pide «1 del 7» al 091 507 257. Hoy de 20 a 23.\n\n📍 Tequeños en Mercedes, Soriano. Delivery y para llevar.\n\n#Tequeños #TequeñosVenezolanos #Mercedes #ComidaVenezolana #Arepalandia",
    "hashtags": [
     "#Tequeños",
     "#TequeñosVenezolanos",
@@ -134,16 +163,17 @@
     "#ComidaVenezolana",
     "#Arepalandia"
    ],
-   "alt": "Tequeños de queso llanero de Arepalandia, comida venezolana en Mercedes, Uruguay."
+   "alt": "Tequeños de queso llanero de Arepalandia, comida venezolana en Mercedes, Uruguay. Cinco tequeños dorados, uno con el queso a la vista."
   },
   {
-   "id": "2026-11-08-b",
-   "fecha": "2026-11-08",
+   "id": "2026-12-06-b",
+   "fecha": "2026-12-06",
    "hora": "19:30",
    "donde": "Estado de WhatsApp",
-   "titulo": "Domingo de tequeños",
-   "foto": "Usa el mismo video de los tequeños.",
-   "texto": "Domingo de tequeños 🧀 5 tequeños de queso llanero a $140.\n\nEscríbenos al 091 507 257 y te los llevamos. Hoy de 20 a 23."
+   "titulo": "Domingo en casa",
+   "foto": "Usa la misma pieza de los tequeños del sábado.",
+   "imagen": "piezas/2026-12-05-b.jpg",
+   "texto": "Domingo para no cocinar 🙌 Arepas desde $170, tequeños $140, salchipapas $450.\n\nEscríbenos al 091 507 257 y te lo llevamos. Hoy de 20 a 23."
   }
  ],
  "respuestas": [
